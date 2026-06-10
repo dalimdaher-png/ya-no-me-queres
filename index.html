@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Una pregunta importante 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bubblegum+Sans&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Fondo con corazones flotantes -->
+  <div class="bg-hearts" id="bg-hearts"></div>
+
+  <!-- ===================== PANTALLA 1: INICIAL ===================== -->
+  <section id="screen-initial" class="screen active">
+    <div class="screen-content">
+      <div class="bubble-card initial-card">
+        <div class="deco-top">💕 💕 💕</div>
+        <div class="main-emoji">🐱🐭</div>
+        <p class="initial-text">Tengo una pregunta<br>muy importante…</p>
+        <button id="btn-open" class="btn btn-pink">Ver 💌</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA 2: PREGUNTA ===================== -->
+  <section id="screen-question" class="screen hidden">
+    <div class="screen-content">
+      <div class="bubble-card question-card">
+        <div class="deco-top">🌸 🌸 🌸</div>
+        <p class="question-text">¿Ya no me<br>querés? 🥺</p>
+        <div class="btn-group">
+          <button id="btn-yes" class="btn btn-yes">Sí, te quiero 💕</button>
+          <button id="btn-no"  class="btn btn-no">No… 😤</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA 3: SÍ ===================== -->
+  <section id="screen-yes" class="screen hidden">
+    <div class="screen-content">
+      <div class="response-wrap">
+        <div id="hearts-burst" class="hearts-burst"></div>
+        <div class="response-image-frame">
+          <img
+            src="assets/si.jpg"
+            alt="Te quiero"
+            class="response-img"
+            onerror="this.parentElement.classList.add('img-missing'); this.remove();"
+          >
+        </div>
+        <div class="extraño-card">
+          <p class="extraño-text">TE EXTRAÑO</p>
+          <p class="extraño-sub">💕 muchísimo 💕</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PANTALLA 4: NO ===================== -->
+  <section id="screen-no" class="screen hidden">
+    <div class="screen-content">
+      <div class="bubble-card no-card">
+        <div class="no-emoji">😢💔</div>
+        <p class="no-text">¿En serio…?</p>
+        <button id="btn-reconsider" class="btn btn-pink">Pensalo de nuevo 🥺</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
