@@ -65,7 +65,14 @@
   <section id="screen-no" class="screen hidden">
     <div class="screen-content">
       <div class="bubble-card no-card">
-        <div class="no-emoji">😢💔</div>
+        <div class="response-image-frame" style="margin-bottom:18px;">
+          <img
+            src="assets/no.jpeg"
+            alt="No…"
+            class="response-img"
+            onerror="this.parentElement.classList.add('img-missing'); this.remove();"
+          >
+        </div>
         <p class="no-text">¿En serio…?</p>
         <button id="btn-reconsider" class="btn btn-pink">Pensalo de nuevo 🥺</button>
       </div>
